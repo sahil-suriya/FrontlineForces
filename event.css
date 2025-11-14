@@ -1,0 +1,480 @@
+/*--------- Google Font import -----------*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/*----------------- Root & Base Styles -----------------*/
+:root {
+  --primary-color: #071b37;
+  --secondary-color: #1a1a1a;
+  --third-color: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/*----------------- Utilities -----------------*/
+.white {
+  color: var(--third-color);
+}
+
+.shadow-lg {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px,
+              rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.mt-1 { margin-top: 1rem; }
+.mt-2 { margin-top: 2rem; }
+.mb-1 { margin-bottom: 1rem; }
+.mb-2 { margin-bottom: 2rem; }
+
+.container {
+  padding: 60px 10px;
+}
+
+.heading {
+  color: var(--secondary-color);
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--primary-color);
+  border: none;
+  border-radius: 0.2rem;
+  padding: 1rem 2rem;
+  color: var(--third-color);
+  font-weight: 500;
+  font-size: 0.8rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(10px);
+}
+
+/*----------------- Top Bar -----------------*/
+.top-bar {
+  padding: 12px 20px;
+}
+
+.notification {
+  color: var(--secondary-color);
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/*----------------- Header -----------------*/
+.header {
+  background: linear-gradient(0deg, rgb(0, 10, 70), rgba(122, 158, 209, 0.996)), url(img/webinar-booking.jpg);
+  background-position: top center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.subheading {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.main-heading {
+  color: var(--third-color);
+  font-size: 2.2rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 26px 0;
+}
+
+.inner-row {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.inner-row .col .date,
+.inner-row .col .time {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--third-color);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.date i,
+.time i {
+  color: var(--third-color);
+  background: var(--primary-color);
+  font-size: 1.6rem;
+  padding: 8px;
+  border-radius: 0.3rem;
+  margin: 1rem 0;
+}
+
+.para-line {
+  font-size: 1rem;
+  text-align: center;
+  padding: 1.5rem 0;
+}
+
+/*----------------- Form -----------------*/
+.form-area {
+  background: #ffffff;
+  padding: 1.2rem;
+}
+
+.form-heading {
+  font-size: 1.6rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.form-area hr {
+  color: #d4d4d4;
+  margin: 20px 0;
+}
+
+.input-field {
+  margin: 1rem 0;
+  padding: 0 0.5rem;
+}
+
+.input-field label {
+  font-size: 0.9rem;
+}
+
+.input-field input {
+  width: 100%;
+  background: var(--third-color);
+  border: 1px solid #d4d4d4;
+  font-size: 0.9rem;
+  font-weight: 400;
+  padding: 0.8rem;
+}
+
+/*----------------- Topics -----------------*/
+.topics {
+  background: #f6f6f6;
+}
+
+.topics-row .col {
+  background: var(--third-color);
+  margin: 2rem 1rem;
+  padding: 2rem;
+  box-shadow: var(--box-shadow, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px);
+}
+
+.topics-row .col i {
+  color: var(--third-color);
+  background: var(--primary-color);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  padding: 0.6rem;
+  border-radius: 5px;
+}
+
+.topic-heading {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.topic-btn-area {
+  display: flex;
+  justify-content: center;
+}
+
+/*----------------- Host Section -----------------*/
+.host-feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.host-feature i {
+  color: var(--third-color);
+  background: var(--primary-color);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  padding: 0.4rem;
+  border-radius: 5px;
+}
+
+.feature-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/*----------------- Testimonials -----------------*/
+.testimonial {
+  background: #f6f6f6;
+}
+
+.testimonial-row .col {
+  border-top: 4px solid var(--primary-color);
+  background: var(--third-color);
+  margin-bottom: 1.6rem;
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: var(--box-shadow);
+}
+
+.testimonial-row .col img {
+  width: 26%;
+  border-radius: 50%;
+}
+
+.client-name {
+  margin-top: 0.5rem;
+}
+
+.testimonial-divider {
+  border-bottom: 1px solid #8e44ad;
+  width: 50px;
+  margin: 0.5rem 0;
+}
+
+/*----------------- Partners -----------------*/
+.partners {
+  margin: 3rem 0;
+}
+
+.partner-logo {
+  width: 70%;
+  padding: 0.5rem 0;
+}
+
+/*----------------- Footer -----------------*/
+.footer .container {
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(49, 30, 3, 0.5)), url(img/footer.jpg);
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/*----------------- Desktop Responsive -----------------*/
+@media screen and (min-width: 789px) {
+  .container {
+    padding: 5rem;
+  }
+
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .heading {
+    font-size: 2.4rem;
+  }
+
+  .header {
+    background: linear-gradient(0deg, rgba(147, 129, 129, 0.8), #4f709f), url(img/webinar-booking.jpg);
+  }
+
+  .header > .container {
+    height: 100vh;
+    display: flex;
+  }
+
+  .header .container .row {
+    gap: 5rem;
+  }
+
+  .header-content .main-heading {
+    font-size: 3.2rem;
+    text-align: left;
+  }
+
+  .header-content .subheading {
+    text-align: left;
+  }
+
+  .inner-row {
+    justify-content: flex-start;
+    gap: 3rem;
+  }
+
+  .inner-row .col .date,
+  .inner-row .col .time {
+    flex-direction: row;
+    gap: 0.5rem;
+  }
+
+  .form-area {
+    padding: 2rem;
+  }
+
+  .topics-row {
+    display: flex;
+    justify-content: center;
+  }
+
+  .testimonial-row {
+    display: flex;
+    gap: 3rem;
+  }
+
+  .testimonial-row .col {
+    padding: 3rem;
+  }
+
+  .testimonial-row .col img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .footer .container {
+    padding: 8rem 0;
+  }
+
+  .footer .container .para-line {
+    text-align: center;
+    max-width: 50%;
+  }
+}
+
+/*----------------- Mobile Responsive -----------------*/
+@media screen and (max-width: 788px) {
+  .row {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .inner-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .header-content .main-heading,
+  .header-content .subheading {
+    text-align: center;
+    font-size: 1.8rem;
+  }
+
+  .form-area {
+    padding: 1rem;
+  }
+
+  .form-heading {
+    font-size: 1.2rem;
+  }
+
+  .topics-row {
+    flex-direction: column;
+  }
+
+  .topics-row .col {
+    margin: 1rem 0;
+  }
+
+  .host-feature {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .testimonial-row {
+    flex-direction: column;
+  }
+
+  .testimonial-row .col {
+    width: 100%;
+    padding: 1.5rem 1rem;
+  }
+
+  .testimonial-row .col img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .partner-row {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .partner-logo {
+    width: 50%;
+  }
+
+  .footer .container {
+    padding: 4rem 1rem;
+    text-align: center;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .container {
+    padding: 2rem 1rem;
+  }
+
+  .main-heading {
+    font-size: 1.6rem;
+  }
+
+  .para-line {
+    padding: 1rem 0;
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+  .heading {
+    font-size: 1.5rem;
+  }
+
+  .testimonial-row .col .testimonial-divider {
+    margin: 1rem auto;
+  }
+
+  .top-bar {
+    padding: 10px;
+  }
+
+  .notification {
+    font-size: 0.9rem;
+  }
+}
